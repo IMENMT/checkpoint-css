@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Global styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8; /* gris très clair */
+  color: #333; /* gris foncé */
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #607d8b; /* gris bleuté */
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar a {
+  display: inline-block;
+  color: #e1f5fe; /* bleu très clair */
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #00bcd4; /* bleu ciel */
+}
+
+/* Sections */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(to right, #00bcd4, #90a4ae); /* bleu ciel → gris */
+  color: white;
+}
+
+/* Projects section */
+.projects {
+  background: #cfd8dc; /* gris clair */
+}
+
+/* Footer */
+.footer {
+  background: #455a64; /* gris foncé */
+  color: #e1f5fe; /* bleu clair */
+  padding: 20px;
+}
